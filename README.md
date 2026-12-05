@@ -8,7 +8,7 @@
 
 ## About me
 
-I've spent 7 years building web flows where mistakes are costly: checkout, payments, insurance claims and pharmaceutical purchasing. Front-end specialist (React, TypeScript) who also works in Node.js/Express. Now doing an MSc at Queen Mary University of London and building AI products where the person, not the model, has the last word.
+I've spent 7 years building web flows where mistakes are costly: checkout, payments, insurance claims and pharmaceutical purchasing. Front-end specialist (React, TypeScript) who also works in Node.js/Express and Python. Now doing an MSc at Queen Mary University of London and building AI products where the person, not the model, has the last word.
 
 I'm also an illustrator ([@pixy.bong](https://instagram.com/pixy.bong)) and a violinist. I draw the artwork for my own product.
 
