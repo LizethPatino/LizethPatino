@@ -2,7 +2,7 @@
   <img src="banner.png" alt="Hi, I'm Liz. Software engineer, AI products, illustrator and violinist, London. Illustration of a little witch holding a lantern, drawn by me." width="100%">
 </p>
 
-**MSc Advanced Computer Science (Design stream)** at Queen Mary University of London · Illustration by me ([@pixy.bong](https://instagram.com/pixy.bong))
+**MSc Advanced Computer Science** at Queen Mary University of London · Illustration by me ([@pixy.bong](https://instagram.com/pixy.bong))
 
 ---
 
