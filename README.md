@@ -1,83 +1,65 @@
-# Hi, I'm Liz 🤗
+Hi, I'm Liz. Software engineer, AI products, illustrator and violinist, London. Illustration of a little witch holding a lantern, drawn by me.
+MSc Advanced Computer Science (Design stream) at Queen Mary University of London · Illustration by me (@pixy.bong)
 
-**Frontend Engineer · AI Product Designer · Illustrator**  
-Building human-centered AI experiences at the intersection of code, design, and emotion.
+About me
+I've spent 7 years building web flows where mistakes are costly: checkout, payments, insurance claims and pharmaceutical purchasing. Front-end specialist (React, TypeScript) who also works in Node.js/Express. Now doing an MSc at Queen Mary University of London and building AI products where the person, not the model, has the last word.
 
----
+I'm also an illustrator (@pixy.bong) and a violinist. I draw the artwork for my own product.
 
-## About me
+What I'm building
+Vibemosphere · AI art journal
+An emotional mirror for illustrators.
 
-I'm a Frontend Engineer with 6+ years of experience who builds things that feel human.
 
-My work lives where technology meets emotion — I design and code interfaces for AI products that put people in control, not the algorithm. I believe the best AI experiences are the ones where the human still has the last word.
 
-I'm also an illustrator ([@pixybong](https://instagram.com/pixy.bong)) — which means I think about interfaces the way I think about drawings: every decision carries feeling.
+Four Vibemosphere screens: the AI reading with mood tags, a quote and a song; the refine options; the Vibe Journal with saved illustrations; and the Vibe Map plotting drawings by valence and arousal.
 
-Currently based in London, UK 🇬🇧
+You upload an illustration and Vibemosphere reads its emotional tone. It returns a short title, three mood tags, a real song, a real quote and a short "Why this vibe?". Entries go into a weekly Vibe Journal and a Vibe Map that plots them by valence and arousal (Russell's circumplex model of affect).
 
----
+The person stays in control: accept the reading, refine it (Lighter, Deeper, Warmer…) or describe it yourself.
+Prompt evaluated like a test suite: 5 major versions, the same illustrations re-run through each one and scored against my own rubric.
+Hallucination checks: every song is verified with the Spotify Web API before it is shown.
+Grounded in art-therapy practice. Visual identity and test illustrations are my own.
+React 19 · TypeScript · Vite · Node.js/Express · Gemini · Supabase
 
-## What I'm building
+Buddy Finder · Tech lead, team of 4 (in progress)
+A web app that puts students with tickets for the same Students' Union event into small groups with shared interests, so nobody arrives alone. I defined the architecture and the API contract, I'm building the Flask API, and I review every PR.
 
-### [Vibemosphere](https://github.com/LizethPatino/vibemosphere)
-*An AI-powered emotional mirror for illustrators.*
+Flask · React · PostgreSQL (Neon) · Docker · Kubernetes on Google Cloud
 
-Vibemosphere reads the emotional vibe of an illustration and reflects it back — as a poetic title, mood tags, a song recommendation, and a gentle reflection — so the creator can recognize what they were feeling all along.
+UK Job Scout Agent
+A daily pipeline that filters UK job listings with deterministic rules first (zero tokens), then scores the rest with an LLM using a structured JSON rubric.
 
-**The AI doesn't interpret for you. It holds up a mirror.**
+Python · Reed API · Gemini · GitHub Actions
 
-Built with React 19 · TypeScript · Gemini 2.5 Flash · Express · Supabase
+How I think about my work
+I care about	Which means
+Human-centred AI	The AI offers a hypothesis, not a verdict. Users have the last word
+Emotional design	Interfaces should feel, not just function
+Building what I design	I take ideas from design to production
+Trustworthy AI	I test prompts, check for hallucinations and design for errors
+Tech stack
+Front-end: React · TypeScript · Next.js · Vite · TailwindCSS · accessibility
+Back-end: Node.js/Express · Python (Flask) · Java · REST APIs
+Data and cloud: PostgreSQL (Supabase, Neon) · Google Cloud · Docker
+Quality: Jest · React Testing Library · end-to-end testing
+AI: Claude · Cursor · Gemini API · prompt design and evaluation
+Design: Figma · Canva · illustration
 
-→ [View project](https://github.com/LizethPatino/vibemosphere)
+Languages: Spanish (native) · English (professional) · Japanese (JLPT N5)
 
----
+Areas I'm exploring
+HCI and affective computing: how technology can recognise and respond to emotion
+Human-in-the-loop AI: systems where people correct, calibrate and co-create with AI
+AI and creative expression: art, music and self-reflection
+Prompt evaluation: structured outputs, rubrics and hallucination control
+Beyond code
+I draw (@pixy.bong), play violin in the Queen Mary Music Society, go to museums and concerts, and watch football. All of it ends up in my code anyway.
 
-## How I think about my work
+I'm interested in technology that makes people feel more like themselves, not less.
 
-| I care about | Which means |
-|:---|:---|
-| Human-centered AI | Users always have the last word |
-| Emotional design | Interfaces should feel, not just function |
-| Building what I design | No handoff — I take ideas to production |
-| Ethical technology | AI as amplifier, not replacement |
+Let's connect
+ 
 
----
+"The AI doesn't interpret for you. It holds up a mirror."
 
-## Tech stack
-
-| Layer | Tools |
-|:---|:---|
-| **Frontend** | React, Next.js, TypeScript, TailwindCSS, Vite |
-| **Backend** | Node.js, Express, Prisma |
-| **AI** | Gemini API, Claude, Cursor, prompt engineering, multimodal LLMs |
-| **Database** | PostgreSQL (Supabase, Neon), MongoDB |
-| **Design** | Figma, Procreate |
-| **Languages** | Spanish (native) · English (B2), Japanese (N5) |
-
----
-
-## Areas I'm exploring
-
-- **HCI & Affective Computing** — how technology can recognize and respond to human emotional states
-- **Human-in-the-loop AI** — designing systems where users calibrate, correct, and co-create with AI
-- **Longitudinal UX** — experiences that grow more valuable over time, not just in the moment
-- **Prompt Engineering** — designing structured contracts with language models for consistent, typed outputs
-
----
-
-## A bit more about me
-
-When I'm not building, I'm drawing ([@pixybong](https://instagram.com/pixy.bong)), watching football, visiting museums, or learning something that has nothing to do with code — which always ends up influencing my code anyway.
-
-I'm interested in the kind of technology that makes people feel more like themselves, not less.
-
----
-
-## Let's connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Liz_Patiño-0077B5?style=flat&logo=linkedin)](https://linkedin.com/in/lizethpatino)
-[![Instagram](https://img.shields.io/badge/Pixybong-ilustrations-E4405F?style=flat&logo=instagram)](https://instagram.com/pixy.bong)
-
----
-
-*"The AI doesn't interpret for you. It holds up a mirror."*
